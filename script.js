@@ -152,17 +152,3 @@ getRandomCat(); */
 function fullscreen() {
     document.documentElement.requestFullscreen();
 }
-
-function updateCountdown() {
-    const countdownElement = document.getElementById("countdown");
-    const countdownText = document.getElementById("countdown-text");
-    if (countdownElement) {
-        if (countdown > 0) {
-            countdownElement.textContent = countdown;
-        } else {
-            countdownText.textContent = "GTA VI is out!";
-        }
-    }
-
-}
-updateCountdown();

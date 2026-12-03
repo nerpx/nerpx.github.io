@@ -18,7 +18,7 @@ const about = `
 <div class="brdouble"></div>
 <p> -South Park 2026 </p>
 <div class="br"></div>
-<p>Version: Public Release 1.3.2</p>
+<p>Version: Public Release 1.3.3</p>
 <div class="br"></div>`
 //<p>Random cats provided by thecatapi.com</p>`;
 
@@ -34,7 +34,7 @@ const hints = `<h3>Hints</h3>
 <p>Find extra projects of mine at my github under the profile tab.</p>`;
 
 const info = `<h3>Profile</h3>
-<img src="/images/ibm.jpeg" alt="Profile Picture"></img>
+<img src="/images/ibm.jpeg" alt="Profile Picture" class="pfp"></img>
 <p><a href="https://github.com/nerpx" target="_blank" style="text-decoration: underline;">NerpX on Github</a></p>
 <p>I make websites and fix stuff.</p>
 <div class="br"></div>
@@ -47,8 +47,6 @@ const contact = `<h3>Contact</h3>
 <p>Problems? Just send a Email to the following email</p>
 <p>nerpx1@gmail.com</p>
 <p>The same email serves as the general purpose site email for inquiries, support, or suggestions.</p>`;
-
-const countdown = 19 - new Date().getDate();
 
 // journal
 const journalEntries = [
