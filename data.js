@@ -4,6 +4,7 @@ const phrases = [
     "Check out jose's site!",
     `rockstar games give me money`,
     `GTA 6!`,
+    "New Domain!"
 ];
 
 // Tabs
@@ -45,7 +46,7 @@ const info = `<h3>Profile</h3>
 
 const contact = `<h3>Contact</h3>
 <p>Problems? Just send a Email to the following email</p>
-<p>nerpx1@gmail.com</p>
+<p>webmaster@nerpx.dev</p>
 <p>The same email serves as the general purpose site email for inquiries, support, or suggestions.</p>`;
 
 // journal
