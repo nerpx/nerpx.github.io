@@ -12,9 +12,8 @@ const main = `<h3> Main </h3>
 const about = `
 <h3>About</h3>
 <div class="brhalf"></div> 
-<p class="aboutp">"Hopefully things'll be better in november... That's when grand theft auto six comes out."</p>
+<p class="aboutp">""</p>
 <div class="brdouble"></div>
-<p> -South Park 2026 </p>
 <div class="br"></div>
 <p>Version: Public Release 1.3.3</p>
 <div class="br"></div>`
