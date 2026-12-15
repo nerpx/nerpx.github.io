@@ -1,9 +1,6 @@
 // Phrases
 const phrases = [
-    "Mari Kart.",
     "Check out jose's site!",
-    `rockstar games give me money`,
-    `GTA 6!`,
     "New Domain!"
 ];
 

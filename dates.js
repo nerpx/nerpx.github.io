@@ -12,11 +12,6 @@ if (month == 8 && date == 22) {
 if (month == 12 && date == 27) {
     document.getElementById('phrase').innerText= "Happy Birthday Jose!";
 }
-
-if (month == 11 && date == 19) {
-    document.getElementById('phrase').innerText= "GRAND THEFT AUTO 6!!!";
-}
-
 // Holidays
 
 if (month == 11 && date == 26) {
